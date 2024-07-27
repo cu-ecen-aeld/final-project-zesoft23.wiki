@@ -11,6 +11,9 @@ The project shall [use Buildroot as](https://buildroot.org/) its Build System.
 
 The project shall use [the BeagleBone Black Microcontroller](https://www.beagleboard.org/boards/beaglebone-black) which is supported by [the Build Root Project.](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki)
 
+![image](https://github.com/user-attachments/assets/ec404538-95d1-4370-b034-f64a69bf4639)
+
+
 ## Open Source Projects Used
 
 [The Linux GPIO lib](https://www.kernel.org/doc/html/latest/driver-api/gpio/index.html) shall be used to toggle the GPIO pins on and off.
