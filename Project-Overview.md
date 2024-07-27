@@ -34,4 +34,5 @@ Buildroot Repository code will be hosted at https://github.com/cu-ecen-aeld/fina
 Application code will be hosted in in a repository at https://github.com/cu-ecen-aeld/final-project-zesoft23
 
 ## Schedule Page
-TBD: Include link to shared schedule wiki page below.
+
+https://github.com/users/zesoft23/projects/1
