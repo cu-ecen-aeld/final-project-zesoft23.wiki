@@ -33,6 +33,8 @@ N/A
 ## Source Code Organization
 
 Buildroot Repository code will be hosted at https://github.com/cu-ecen-aeld/final-project-zesoft23
+Algorithm + GPIO toggling algorithm will be hosted at https://github.com/zesoft23/morse-code-driver
+This project is also where the Sprint Schedule is
 
 Application code will be hosted in in a repository at https://github.com/cu-ecen-aeld/final-project-zesoft23
 
