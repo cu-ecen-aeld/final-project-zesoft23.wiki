@@ -4,7 +4,7 @@ This page provide's an overview of Jack's contribution to the AESD Final Project
 
 Video Outline
 
-[Youtube Link](https://www.youtube.com/watch?v=laY0UJMuGS0&feature=youtu.be)
+[Youtube Link](https://youtu.be/JlZGDid_f3o)
 
 The video demonstrates:
 
