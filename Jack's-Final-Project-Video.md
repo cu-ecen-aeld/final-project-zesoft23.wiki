@@ -10,9 +10,8 @@ The video demonstrates:
 
     Tour through the source code
     Connecting to a BeagleBone Black
-    Explaining WPM
     Running basic characters and comparing to Morse Code
-    Running "I LOVE EMBEDDED PROGRAMMING:
+    Running "I LOVE EMBEDDED PROGRAMMING"
 
 Challenges
 
