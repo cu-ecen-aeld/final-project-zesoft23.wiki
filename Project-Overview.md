@@ -16,15 +16,16 @@ The project shall use [the BeagleBone Black Microcontroller](https://www.beagleb
 
 ## Open Source Projects Used
 
-[The Linux GPIO lib](https://www.kernel.org/doc/html/latest/driver-api/gpio/index.html) shall be used to toggle the GPIO pins on and off.
+The project shall use the [BeagleBone Black Single Board Computer](https://docs.beagleboard.org/latest/intro/beagle101/blinkLED.html) which has a method for flashing an LED on or off dynamically.
 
 ## Previously Discussed Content
 
-aesdchar will be used to "read" the text passed into the driver from userspace.
+The BuildRoot system from the aesdchar project will be used, but no user/kernel code from it will be used.
 
 ## New Content
 
-- Toggling GPIO pins i.e. using the Linux GPIO Library
+- Toggling a file at dynamic rate
+- Longopts to a C Function
 
 ## Shared Material
 
