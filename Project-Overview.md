@@ -1,7 +1,12 @@
 # Overview
 
 ## Morse Code Converter Driver
-This project shall create a driver within Linux that takes a string input and [converts it to Morse Code](https://en.wikipedia.org/wiki/Morse_code) at a set 13 WPM, which is the [previous speed that General](http://arrl.org/learning-morse-code) Licensee had to meet. The GPIO pin on the system will be toggled on or off at the correct rhythm to indicate a specific character within the Morse code Lexicon. A functional setup would also include this GPIO pin being passed into a transceiver and sent out on a particular frequency [under "Continuous Wave" operations.](https://en.wikipedia.org/wiki/Continuous_wave) This will be stretch and/or future work, only the GPIO falls under the scope of this project.
+This project shall create an application program that runs on an Embedded Linux OS created in Build Root that takes a string input and [converts it to Morse Code](https://en.wikipedia.org/wiki/Morse_code) at a WPM rate that is also inputted. The User LED will be used to flash the Morse Code function. Further work in this project would include a functional setup with a GPIO pin being set high and low and connected to a transceiver and sent out on a particular frequency [under "Continuous Wave" operations.](https://en.wikipedia.org/wiki/Continuous_wave) This will be stretch and/or future work, only the LED flash falls under the scope of this project
+
+
+#### This is the original project description and is now future work!
+
+~This project shall create a driver within Linux that takes a string input and [converts it to Morse Code](https://en.wikipedia.org/wiki/Morse_code) at a set 13 WPM, which is the [previous speed that General](http://arrl.org/learning-morse-code) Licensee had to meet. The GPIO pin on the system will be toggled on or off at the correct rhythm to indicate a specific character within the Morse code Lexicon. A functional setup would also include this GPIO pin being passed into a transceiver and sent out on a particular frequency [under "Continuous Wave" operations.](https://en.wikipedia.org/wiki/Continuous_wave) This will be stretch and/or future work, only the GPIO falls under the scope of this project.~
 
 ## Target Build System
 
