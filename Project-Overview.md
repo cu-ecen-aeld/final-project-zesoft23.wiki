@@ -42,3 +42,7 @@ Application code will be hosted in in a repository at https://github.com/cu-ecen
 ## Schedule Page
 
 https://github.com/users/zesoft23/projects/1
+
+## Final Video
+
+https://github.com/cu-ecen-aeld/final-project-zesoft23/wiki/Jack's-Final-Project-Video
